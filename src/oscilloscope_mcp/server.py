@@ -19,7 +19,14 @@ _mcp_asgi = mcp.http_app(path="/")
 app = FastAPI(title="OscilloscopeMCP", version=__version__)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=[
+        "http://127.0.0.1:10937",
+        "http://localhost:10937",
+        "tauri://localhost",
+        "http://tauri.localhost",
+        "https://tauri.localhost",
+    ],
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
