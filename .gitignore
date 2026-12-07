@@ -74,3 +74,7 @@ logs/
 # Node (future webapp)
 node_modules/
 webapp/frontend/dist/
+
+# editor and agent backup files
+*.bak-*
+*.bak_*
