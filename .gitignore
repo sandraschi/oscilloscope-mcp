@@ -78,3 +78,7 @@ webapp/frontend/dist/
 # editor and agent backup files
 *.bak-*
 *.bak_*
+
+# Fleet backup artifacts (BUG-097; see mcp-central-docs/standards/GIT_AND_GITHUB.md)
+*.bak
+*.bak.*
